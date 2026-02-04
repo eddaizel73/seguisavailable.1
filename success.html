@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <title>Activación exitosa</title>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, minimun-sacale=1.0">
+
+    <link rel="icon" href="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/icon.ico?v=1747812858677">
+    <link rel="stylesheet" href="success.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            min-height: 100vh;
+            font-family: 'Roboto', sans-serif;
+            background-image: url("3_57fee22710b04cebe1d5.svg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            color: #333;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 480px;
+            width: 90%;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 20px;
+        }
+
+        .container img {
+            width: 100px;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .titlex {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .psg img {
+            width: 150px;
+            margin-bottom: 25px;
+        }
+
+        /* Sección de Orden de Compra */
+        .order-info {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: left;
+            border-top: 5px solid #007bff;
+        }
+
+        .order-info h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: #007bff;
+            font-weight: 700;
+        }
+
+        .order-info p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .order-info .label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .order-info .info {
+            color: #555;
+        }
+
+        .order-info .divider {
+            height: 1px;
+            background-color: #f0f0f0;
+            margin: 10px 0;
+        }
+
+        .order-info .icon {
+            font-size: 16px;
+            margin-right: 8px;
+            color: #007bff;
+        }
+
+        /* Pie de página centrado en la parte inferior */
+        .footer {
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Media Queries para mejorar la experiencia móvil */
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+
+            .titlex {
+                font-size: 20px;
+            }
+
+            .subtitle {
+                font-size: 12px;
+            }
+
+            .order-info {
+                padding: 15px;
+            }
+
+            .order-info h3 {
+                font-size: 18px;
+            }
+
+            .order-info p {
+                font-size: 12px;
+            }
+
+            .footer a {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            html, body {
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .titlex {
+                font-size: 18px;
+            }
+
+            .subtitle {
+                font-size: 12px;
+            }
+
+            .order-info h3 {
+                font-size: 16px;
+            }
+
+            .order-info p {
+                font-size: 12px;
+            }
+
+            .footer a {
+                font-size: 12px;
+            }
+        }
+    </style>
+
+    <script>
+        // Redirigir después de 3 segundos
+        setTimeout(function() {
+            window.location.href = "https://www.msn.com/";
+        }, 3000); // 3000ms = 3 segundos
+    </script>
+</head>
+
+<body>
+    <div class="main-content">
+        <section id="lc">
+            <div class="container">
+                <img src="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/logo.png?v=1747812880070" alt="Logo">
+                <h2 class="titlex">Pago exitoso</h2>
+                <div class="psg">
+                    <img src="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/psuccess.gif?v=1747812885286" alt="">
+                </div>
+                <p class="subtitle">Tu cuenta ha sido activada exitosamente, gracias por seguir usando nuestros servicios.</p>
+
+                <!-- Sección de Orden de Compra -->
+                <div class="order-info">
+                    <h3>ORDEN DE COMPRA</h3>
+                    <p><span class="label"><i class="icon">#</i>Número de Orden:</span> <span class="info">OC-2025-001</span></p>
+                    <div class="divider"></div>
+                    <p><span class="label"><i class="icon">🏢</i>Proveedor:</span></p>
+                    <p><span class="label"><i class="icon">🏷️</i>Nombre:</span> <span class="info">Microsoft S.A.</span></p>
+                    <p><span class="label"><i class="icon">📍</i>Dirección:</span> <span class="info">One Microsoft Way, Redmond, WA 98052</span></p>
+                    <p><span class="label"><i class="icon">📞</i>Teléfono:</span> <span class="info">+153 456 7890</span></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Pie de página al final -->
+    <div class="footer">
+        <a href="#">Términos de uso</a> |
+        <a href="#">Privacidad y cookies</a> |
+        <a href="#">...</a><br />
+        Usa la exploración privada si este no es tu dispositivo. <a href="#">Más información</a>.
+    </div>
+</body>
+
+</html>
